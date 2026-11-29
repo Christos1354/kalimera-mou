@@ -1,6 +1,6 @@
 {
   "name": "Καλή Μέρα μου · My Good Day",
-  "short_name": "Καλή Μέρα μου",
+  "short_name": "Καλημέρα μου",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

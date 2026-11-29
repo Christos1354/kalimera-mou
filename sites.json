@@ -1,5 +1,5 @@
 {
- "updated": "21-11-2026_16-47",
+ "updated": "29-11-2026_15-55",
  "k": 569572794,
  "sites": [
   {
@@ -125,6 +125,34 @@
    "d": [
     "Ένα κερί για κάθε πίστη",
     "A candle for every faith"
+   ],
+   "show": true
+  },
+  {
+   "e": "🔆",
+   "c": "#7a4fd0",
+   "url": "https://aftognosia-4all.pages.dev/",
+   "n": [
+    "Αυτογνωσία",
+    "Self-Knowledge"
+   ],
+   "d": [
+    "Ποια είναι η πρόκλησή σου σήμερα;",
+    "What is your challenge today?"
+   ],
+   "show": true
+  },
+  {
+   "e": "🌱",
+   "c": "#2e8a3e",
+   "url": "https://aftoexelixi-4all.pages.dev/",
+   "n": [
+    "Αυτοεξέλιξη 365 ημερών",
+    "365 Days of Growth"
+   ],
+   "d": [
+    "Μια σκέψη για κάθε μέρα",
+    "A thought for every day"
    ],
    "show": true
   },
