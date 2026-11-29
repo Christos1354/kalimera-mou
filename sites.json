@@ -1,32 +1,32 @@
 {
- "updated": "29-11-2026_15-55",
+ "updated": "29-11-2026_15-58",
  "k": 569572794,
  "sites": [
   {
-   "e": "📰",
-   "c": "#b3261e",
-   "url": "https://news-4all.pages.dev/",
+   "e": "🔆",
+   "c": "#7a4fd0",
+   "url": "https://aftognosia-4all.pages.dev/",
    "n": [
-    "Παγκόσμιος Παλμός",
-    "Global Pulse"
+    "Αυτογνωσία",
+    "Self-Knowledge"
    ],
    "d": [
-    "Ειδήσεις και σύνοψη",
-    "News and summary"
+    "Ποια είναι η πρόκλησή σου σήμερα;",
+    "What is your challenge today?"
    ],
    "show": true
   },
   {
-   "e": "🕯️",
-   "c": "#c97a12",
-   "url": "https://innerlife1111.pages.dev/",
+   "e": "🌱",
+   "c": "#2e8a3e",
+   "url": "https://aftoexelixi-4all.pages.dev/",
    "n": [
-    "InnerLife",
-    "InnerLife"
+    "Αυτοεξέλιξη 365 ημερών",
+    "365 Days of Growth"
    ],
    "d": [
-    "Εσωτερική αναζήτηση",
-    "Inner journey"
+    "Μια σκέψη για κάθε μέρα",
+    "A thought for every day"
    ],
    "show": true
   },
@@ -129,34 +129,6 @@
    "show": true
   },
   {
-   "e": "🔆",
-   "c": "#7a4fd0",
-   "url": "https://aftognosia-4all.pages.dev/",
-   "n": [
-    "Αυτογνωσία",
-    "Self-Knowledge"
-   ],
-   "d": [
-    "Ποια είναι η πρόκλησή σου σήμερα;",
-    "What is your challenge today?"
-   ],
-   "show": true
-  },
-  {
-   "e": "🌱",
-   "c": "#2e8a3e",
-   "url": "https://aftoexelixi-4all.pages.dev/",
-   "n": [
-    "Αυτοεξέλιξη 365 ημερών",
-    "365 Days of Growth"
-   ],
-   "d": [
-    "Μια σκέψη για κάθε μέρα",
-    "A thought for every day"
-   ],
-   "show": true
-  },
-  {
    "e": "📸",
    "c": "#0f8f8a",
    "url": "https://photo-cleanup-christos.pages.dev/",
@@ -209,6 +181,34 @@
    "d": [
     "Ισοκράτης και βυζαντινές κλίμακες",
     "Ison and Byzantine scales"
+   ],
+   "show": true
+  },
+  {
+   "e": "📰",
+   "c": "#b3261e",
+   "url": "https://news-4all.pages.dev/",
+   "n": [
+    "Παγκόσμιος Παλμός",
+    "Global Pulse"
+   ],
+   "d": [
+    "Ειδήσεις και σύνοψη",
+    "News and summary"
+   ],
+   "show": true
+  },
+  {
+   "e": "🕯️",
+   "c": "#c97a12",
+   "url": "https://innerlife1111.pages.dev/",
+   "n": [
+    "InnerLife",
+    "InnerLife"
+   ],
+   "d": [
+    "Εσωτερική αναζήτηση",
+    "Inner journey"
    ],
    "show": true
   }
