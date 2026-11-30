@@ -1,88 +1,18 @@
 {
- "updated": "29-11-2026_15-58",
+ "updated": "30-11-2026_19-02",
  "k": 569572794,
  "sites": [
   {
-   "e": "🔆",
-   "c": "#7a4fd0",
-   "url": "https://aftognosia-4all.pages.dev/",
+   "e": "🕯️",
+   "c": "#c97a12",
+   "url": "https://innerlife1111.pages.dev/",
    "n": [
-    "Αυτογνωσία",
-    "Self-Knowledge"
+    "InnerLife",
+    "InnerLife"
    ],
    "d": [
-    "Ποια είναι η πρόκλησή σου σήμερα;",
-    "What is your challenge today?"
-   ],
-   "show": true
-  },
-  {
-   "e": "🌱",
-   "c": "#2e8a3e",
-   "url": "https://aftoexelixi-4all.pages.dev/",
-   "n": [
-    "Αυτοεξέλιξη 365 ημερών",
-    "365 Days of Growth"
-   ],
-   "d": [
-    "Μια σκέψη για κάθε μέρα",
-    "A thought for every day"
-   ],
-   "show": true
-  },
-  {
-   "e": "🩺",
-   "c": "#c0392b",
-   "url": "https://ygeia-4all.pages.dev/",
-   "n": [
-    "Υγεία 4all",
-    "Health 4all"
-   ],
-   "d": [
-    "Οδηγός υγείας για όλους",
-    "Health guide for everyone"
-   ],
-   "show": true
-  },
-  {
-   "e": "🦉",
-   "c": "#6b4a1f",
-   "url": "https://sofoi-4all.pages.dev/",
-   "n": [
-    "7 ημέρες με τους Σοφούς",
-    "7 Days with the Sages"
-   ],
-   "d": [
-    "Η σοφία στην καθημερινή ζωή",
-    "Wisdom for daily life"
-   ],
-   "show": true
-  },
-  {
-   "e": "🧠",
-   "c": "#2f9a46",
-   "url": "https://mnimi-sofia.pages.dev/",
-   "n": [
-    "Μνήμη & Σοφία",
-    "Memory & Wisdom"
-   ],
-   "d": [
-    "Παιχνίδια μνήμης",
-    "Memory games"
-   ],
-   "show": true
-  },
-  {
-   "e": "🔳",
-   "c": "#2b3a4a",
-   "url": "https://qr-4all.pages.dev/",
-   "n": [
-    "QR Codes 4all",
-    "QR Codes 4all"
-   ],
-   "d": [
-    "Διαβάστε και φτιάξτε κωδικούς QR",
-    "Read and create QR codes"
+    "Εσωτερική αναζήτηση",
+    "Inner journey"
    ],
    "show": true
   },
@@ -101,16 +31,44 @@
    "show": true
   },
   {
-   "e": "📘",
-   "c": "#1d4e9e",
-   "url": "https://english-4all.pages.dev/",
+   "e": "📸",
+   "c": "#0f8f8a",
+   "url": "https://photo-cleanup-christos.pages.dev/",
    "n": [
-    "Αγγλικά σε 5 λεπτά",
-    "English in 5 minutes"
+    "Φωτογραφίες & Flip Album",
+    "Photos & Flip Album"
    ],
    "d": [
-    "Λίγη γραμματική κάθε μέρα",
-    "A little grammar every day"
+    "Καθαρισμός φωτογραφιών, άλμπουμ",
+    "Photo cleanup, album"
+   ],
+   "show": true
+  },
+  {
+   "e": "🔳",
+   "c": "#2b3a4a",
+   "url": "https://qr-4all.pages.dev/",
+   "n": [
+    "QR Codes 4all",
+    "QR Codes 4all"
+   ],
+   "d": [
+    "Διαβάστε και φτιάξτε κωδικούς QR",
+    "Read and create QR codes"
+   ],
+   "show": true
+  },
+  {
+   "e": "🩺",
+   "c": "#c0392b",
+   "url": "https://ygeia-4all.pages.dev/",
+   "n": [
+    "Υγεία 4all",
+    "Health 4all"
+   ],
+   "d": [
+    "Οδηγός υγείας για όλους",
+    "Health guide for everyone"
    ],
    "show": true
   },
@@ -129,16 +87,58 @@
    "show": true
   },
   {
-   "e": "📸",
-   "c": "#0f8f8a",
-   "url": "https://photo-cleanup-christos.pages.dev/",
+   "e": "📘",
+   "c": "#1d4e9e",
+   "url": "https://english-4all.pages.dev/",
    "n": [
-    "Φωτογραφίες & Flip Album",
-    "Photos & Flip Album"
+    "Αγγλικά σε 5 λεπτά",
+    "English in 5 minutes"
    ],
    "d": [
-    "Καθαρισμός φωτογραφιών, άλμπουμ",
-    "Photo cleanup, album"
+    "Λίγη γραμματική κάθε μέρα",
+    "A little grammar every day"
+   ],
+   "show": true
+  },
+  {
+   "e": "🧠",
+   "c": "#2f9a46",
+   "url": "https://mnimi-sofia.pages.dev/",
+   "n": [
+    "Μνήμη & Σοφία",
+    "Memory & Wisdom"
+   ],
+   "d": [
+    "Παιχνίδια μνήμης",
+    "Memory games"
+   ],
+   "show": true
+  },
+  {
+   "e": "🦉",
+   "c": "#6b4a1f",
+   "url": "https://sofoi-4all.pages.dev/",
+   "n": [
+    "7 ημέρες με τους Σοφούς",
+    "7 Days with the Sages"
+   ],
+   "d": [
+    "Η σοφία στην καθημερινή ζωή",
+    "Wisdom for daily life"
+   ],
+   "show": true
+  },
+  {
+   "e": "🎵",
+   "c": "#7b3f8c",
+   "url": "https://isokrati-4all.pages.dev/",
+   "n": [
+    "Διαστήματα",
+    "Intervals"
+   ],
+   "d": [
+    "Ισοκράτης και βυζαντινές κλίμακες",
+    "Ison and Byzantine scales"
    ],
    "show": true
   },
@@ -171,20 +171,6 @@
    "show": true
   },
   {
-   "e": "🎵",
-   "c": "#7b3f8c",
-   "url": "https://isokrati-4all.pages.dev/",
-   "n": [
-    "Διαστήματα",
-    "Intervals"
-   ],
-   "d": [
-    "Ισοκράτης και βυζαντινές κλίμακες",
-    "Ison and Byzantine scales"
-   ],
-   "show": true
-  },
-  {
    "e": "📰",
    "c": "#b3261e",
    "url": "https://news-4all.pages.dev/",
@@ -195,20 +181,6 @@
    "d": [
     "Ειδήσεις και σύνοψη",
     "News and summary"
-   ],
-   "show": true
-  },
-  {
-   "e": "🕯️",
-   "c": "#c97a12",
-   "url": "https://innerlife1111.pages.dev/",
-   "n": [
-    "InnerLife",
-    "InnerLife"
-   ],
-   "d": [
-    "Εσωτερική αναζήτηση",
-    "Inner journey"
    ],
    "show": true
   }
