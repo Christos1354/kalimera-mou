@@ -1,116 +1,32 @@
 {
- "updated": "30-11-2026_19-02",
+ "updated": "17-12-2026_15-00",
  "k": 569572794,
  "sites": [
   {
-   "e": "🕯️",
-   "c": "#c97a12",
-   "url": "https://innerlife1111.pages.dev/",
+   "e": "🪞",
+   "c": "#5b3fa8",
+   "url": "https://aftognosia-4all.pages.dev/",
    "n": [
-    "InnerLife",
-    "InnerLife"
+    "Αυτογνωσία",
+    "Self-knowledge"
    ],
    "d": [
-    "Εσωτερική αναζήτηση",
-    "Inner journey"
+    "Γνώρισε τον εαυτό σου",
+    "Know yourself"
    ],
    "show": true
   },
   {
-   "e": "🛡️",
-   "c": "#7a4fd6",
-   "url": "https://fylakas.pages.dev/",
+   "e": "🌱",
+   "c": "#2e8b57",
+   "url": "https://aftoexelixi-4all.pages.dev/",
    "n": [
-    "Φύλακας",
-    "Guardian"
+    "Αυτοεξέλιξη",
+    "Self-growth"
    ],
    "d": [
-    "Προστασία από απάτες",
-    "Protection from scams"
-   ],
-   "show": true
-  },
-  {
-   "e": "📸",
-   "c": "#0f8f8a",
-   "url": "https://photo-cleanup-christos.pages.dev/",
-   "n": [
-    "Φωτογραφίες & Flip Album",
-    "Photos & Flip Album"
-   ],
-   "d": [
-    "Καθαρισμός φωτογραφιών, άλμπουμ",
-    "Photo cleanup, album"
-   ],
-   "show": true
-  },
-  {
-   "e": "🔳",
-   "c": "#2b3a4a",
-   "url": "https://qr-4all.pages.dev/",
-   "n": [
-    "QR Codes 4all",
-    "QR Codes 4all"
-   ],
-   "d": [
-    "Διαβάστε και φτιάξτε κωδικούς QR",
-    "Read and create QR codes"
-   ],
-   "show": true
-  },
-  {
-   "e": "🩺",
-   "c": "#c0392b",
-   "url": "https://ygeia-4all.pages.dev/",
-   "n": [
-    "Υγεία 4all",
-    "Health 4all"
-   ],
-   "d": [
-    "Οδηγός υγείας για όλους",
-    "Health guide for everyone"
-   ],
-   "show": true
-  },
-  {
-   "e": "✨",
-   "c": "#3b3f8f",
-   "url": "https://innerlife-4all.pages.dev/",
-   "n": [
-    "InnerLife 4all",
-    "InnerLife 4all"
-   ],
-   "d": [
-    "Ένα κερί για κάθε πίστη",
-    "A candle for every faith"
-   ],
-   "show": true
-  },
-  {
-   "e": "📘",
-   "c": "#1d4e9e",
-   "url": "https://english-4all.pages.dev/",
-   "n": [
-    "Αγγλικά σε 5 λεπτά",
-    "English in 5 minutes"
-   ],
-   "d": [
-    "Λίγη γραμματική κάθε μέρα",
-    "A little grammar every day"
-   ],
-   "show": true
-  },
-  {
-   "e": "🧠",
-   "c": "#2f9a46",
-   "url": "https://mnimi-sofia.pages.dev/",
-   "n": [
-    "Μνήμη & Σοφία",
-    "Memory & Wisdom"
-   ],
-   "d": [
-    "Παιχνίδια μνήμης",
-    "Memory games"
+    "365 ημέρες",
+    "365 days"
    ],
    "show": true
   },
@@ -129,23 +45,149 @@
    "show": true
   },
   {
-   "e": "🎵",
-   "c": "#7b3f8c",
-   "url": "https://isokrati-4all.pages.dev/",
+   "e": "🌍",
+   "c": "#1f6f8b",
+   "url": "https://sofia-tou-kosmou.pages.dev/",
    "n": [
-    "Διαστήματα",
-    "Intervals"
+    "Σοφία του Κόσμου",
+    "Wisdom of the World"
    ],
    "d": [
-    "Ισοκράτης και βυζαντινές κλίμακες",
-    "Ison and Byzantine scales"
+    "Παροιμίες, ανάσα, παιχνίδια",
+    "Proverbs, breath, games"
+   ],
+   "show": true
+  },
+  {
+   "e": "💖",
+   "c": "#c2185b",
+   "url": "https://self-care-4all.pages.dev/",
+   "n": [
+    "Self-care",
+    "Self-care"
+   ],
+   "d": [
+    "Αυτοπεποίθηση και χαρά",
+    "Confidence and joy"
+   ],
+   "show": true
+  },
+  {
+   "e": "🚀",
+   "c": "#e0661b",
+   "url": "https://life-4all.pages.dev/",
+   "n": [
+    "Έτοιμος για τη Ζωή",
+    "Ready for Life"
+   ],
+   "d": [
+    "Πρακτικά εργαλεία για νέους",
+    "Practical tools for young people"
+   ],
+   "show": true
+  },
+  {
+   "e": "📖",
+   "c": "#8e5a2b",
+   "url": "https://mia-zoi-4all.pages.dev/",
+   "n": [
+    "Μια ζωή, μια ιστορία",
+    "One life, one story"
+   ],
+   "d": [
+    "Η ιστορία της ζωής μας",
+    "The story of our life"
+   ],
+   "show": true
+  },
+  {
+   "e": "🍎",
+   "c": "#d35400",
+   "url": "https://programma-mas.pages.dev/",
+   "n": [
+    "Το Πρόγραμμά μας",
+    "Our Programme"
+   ],
+   "d": [
+    "Υγιεινή ζωή για τους δυο μας",
+    "Healthy living for two"
+   ],
+   "show": true
+  },
+  {
+   "e": "🩺",
+   "c": "#c0392b",
+   "url": "https://ygeia-4all.pages.dev/",
+   "n": [
+    "Υγεία 4all",
+    "Health 4all"
+   ],
+   "d": [
+    "Οδηγός υγείας για όλους",
+    "Health guide for everyone"
+   ],
+   "show": true
+  },
+  {
+   "e": "🛡️",
+   "c": "#7a4fd6",
+   "url": "https://fylakas.pages.dev/",
+   "n": [
+    "Φύλακας",
+    "Guardian"
+   ],
+   "d": [
+    "Προστασία από απάτες",
+    "Protection from scams"
+   ],
+   "show": true
+  },
+  {
+   "e": "🔍",
+   "c": "#34495e",
+   "url": "https://alitheia-4all.pages.dev/",
+   "n": [
+    "Αλήθεια ή AI;",
+    "Real or AI?"
+   ],
+   "d": [
+    "Τι είναι αληθινό",
+    "What is real"
+   ],
+   "show": true
+  },
+  {
+   "e": "🏡",
+   "c": "#3d8b37",
+   "url": "https://avli-mas.pages.dev/",
+   "n": [
+    "Η Αυλή μας",
+    "Our Yard"
+   ],
+   "d": [
+    "Το παζάρι της παρέας",
+    "The friends' marketplace"
+   ],
+   "show": true
+  },
+  {
+   "e": "📘",
+   "c": "#1d4e9e",
+   "url": "https://english-4all.pages.dev/",
+   "n": [
+    "Αγγλικά σε 5 λεπτά",
+    "English in 5 minutes"
+   ],
+   "d": [
+    "Λίγη γραμματική κάθε μέρα",
+    "A little grammar every day"
    ],
    "show": true
   },
   {
    "e": "🎼",
    "c": "#8a5a2b",
-   "url": "https://byzantini-mousiki.pages.dev/",
+   "url": "https://oktoichos.pages.dev/",
    "n": [
     "Οκτώηχος",
     "Oktoechos"
@@ -153,6 +195,20 @@
    "d": [
     "Βυζαντινή μουσική",
     "Byzantine music"
+   ],
+   "show": true
+  },
+  {
+   "e": "🎵",
+   "c": "#7b3f8c",
+   "url": "https://isokratis-4all.pages.dev/",
+   "n": [
+    "Διαστήματα",
+    "Intervals"
+   ],
+   "d": [
+    "Ισοκράτης και βυζαντινές κλίμακες",
+    "Ison and Byzantine scales"
    ],
    "show": true
   },
@@ -171,6 +227,104 @@
    "show": true
   },
   {
+   "e": "🧠",
+   "c": "#2f9a46",
+   "url": "https://mnimi-sofia.pages.dev/",
+   "n": [
+    "Μνήμη & Σοφία",
+    "Memory & Wisdom"
+   ],
+   "d": [
+    "Παιχνίδια μνήμης",
+    "Memory games"
+   ],
+   "show": true
+  },
+  {
+   "e": "👴",
+   "c": "#b8860b",
+   "url": "https://paizo-me-ton-pappou.pages.dev/",
+   "n": [
+    "Παίζω με τον Παππού",
+    "Play with Grandpa"
+   ],
+   "d": [
+    "Παιχνίδια για μικρά παιδιά",
+    "Games for little ones"
+   ],
+   "show": true
+  },
+  {
+   "e": "⭐",
+   "c": "#d4a017",
+   "url": "https://paixnidokosmos.pages.dev/",
+   "n": [
+    "Παιχνιδόκοσμος",
+    "Game World"
+   ],
+   "d": [
+    "Παιχνίδια για 3–12 ετών",
+    "Games for ages 3–12"
+   ],
+   "show": true
+  },
+  {
+   "e": "🎨",
+   "c": "#e91e63",
+   "url": "https://mikros-zografos.pages.dev/",
+   "n": [
+    "Μικρός Ζωγράφος",
+    "Little Painter"
+   ],
+   "d": [
+    "Ζωγραφική για παιδιά",
+    "Drawing for children"
+   ],
+   "show": true
+  },
+  {
+   "e": "🔳",
+   "c": "#2b3a4a",
+   "url": "https://qr-4all.pages.dev/",
+   "n": [
+    "QR Codes 4all",
+    "QR Codes 4all"
+   ],
+   "d": [
+    "Διαβάστε και φτιάξτε κωδικούς QR",
+    "Read and create QR codes"
+   ],
+   "show": true
+  },
+  {
+   "e": "📸",
+   "c": "#0f8f8a",
+   "url": "https://photo-cleanup-christos.pages.dev/",
+   "n": [
+    "Φωτογραφίες & Flip Album",
+    "Photos & Flip Album"
+   ],
+   "d": [
+    "Καθαρισμός φωτογραφιών, άλμπουμ",
+    "Photo cleanup, album"
+   ],
+   "show": true
+  },
+  {
+   "e": "📱",
+   "c": "#455a64",
+   "url": "https://efarmoges-4all.pages.dev/",
+   "n": [
+    "Όλες οι εφαρμογές",
+    "All the apps"
+   ],
+   "d": [
+    "Όλα τα προγράμματα μαζί",
+    "All the programs together"
+   ],
+   "show": true
+  },
+  {
    "e": "📰",
    "c": "#b3261e",
    "url": "https://news-4all.pages.dev/",
@@ -181,6 +335,34 @@
    "d": [
     "Ειδήσεις και σύνοψη",
     "News and summary"
+   ],
+   "show": true
+  },
+  {
+   "e": "✨",
+   "c": "#3b3f8f",
+   "url": "https://innerlife-4all.pages.dev/",
+   "n": [
+    "InnerLife 4all",
+    "InnerLife 4all"
+   ],
+   "d": [
+    "Ένα κερί για κάθε πίστη",
+    "A candle for every faith"
+   ],
+   "show": true
+  },
+  {
+   "e": "🕯️",
+   "c": "#c97a12",
+   "url": "https://innerlife1111.pages.dev/",
+   "n": [
+    "InnerLife",
+    "InnerLife"
+   ],
+   "d": [
+    "Εσωτερική αναζήτηση",
+    "Inner journey"
    ],
    "show": true
   }
