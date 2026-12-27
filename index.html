@@ -2,6 +2,7 @@
 <html lang="el">
 <head>
 <meta charset="utf-8">
+<script>/* 27-12-2026: ανοίγει στα ελληνικά. Κύπρος, Ελλάδα ή συσκευή στα ελληνικά: σε κάθε νέο άνοιγμα. Αλλού: κρατά τη γλώσσα που διάλεξε ο ίδιος ο επισκέπτης */(function(){try{var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}var home=/Nicosia|Famagusta|Athens/.test(z)||/^el/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''),K={'km-lang':'el'};for(var k in K){if(sessionStorage.getItem('anoigma-'+k))continue;sessionStorage.setItem('anoigma-'+k,'1');if(home||localStorage.getItem(k)===null)localStorage.setItem(k,K[k])}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Καλή Μέρα μου · My Good Day</title>
 <meta name="description" content="Ένα λεπτό που αξίζει, κάθε μέρα. A minute worth having, every day.">
@@ -1048,8 +1049,7 @@ function admReset(){ PROJECTS=JSON.parse(SITES0); admAfter(); toast("Οι αλλ
    ===================================================================== */
 const $ = id => document.getElementById(id);
 let LANG = "el";
-try{ const s=localStorage.getItem("km-lang"); if(s==="el"||s==="en") LANG=s;
-     else if(!(navigator.language||"").toLowerCase().startsWith("el")) LANG="en"; }catch(e){}
+try{ const s=localStorage.getItem("km-lang"); if(s==="el"||s==="en") LANG=s; }catch(e){}
 const L = () => LANG==="el";
 function tr(k,n){ let v=T[LANG][k]; if(v===undefined) v=T.el[k]; if(typeof v==="string" && n!==undefined) v=v.split("{n}").join(n); return v; }
 function trf(k,o){ let v=tr(k); for(const x in o) v=v.split("{"+x+"}").join(o[x]); return v; }
