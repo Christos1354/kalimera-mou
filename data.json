@@ -36,7 +36,7 @@
  },
  "warranty": {
   "months": 24,
-  "presumptionMonths": 12,
+  "presumptionMonths": 24,
   "notifyMonths": 2,
   "repairMaxDays": 25,
   "lawEl": "Νόμος 154(Ι)/2021 για ορισμένες πτυχές των συμβάσεων πώλησης αγαθών (Οδηγία ΕΕ 2019/771)",
@@ -187,8 +187,8 @@
      "e": "🚗",
      "el": "Χορηγία για αυτοκίνητο ατόμων με αναπηρία",
      "en": "Car purchase grant for people with disabilities",
-     "dEl": "Χορηγία για αγορά αυτοκινήτου, αυξημένη κατά 50% το 2026, ανάλογα με την κατηγορία. Επεκτάθηκε και σε παιδιά κάτω των 18. Ρωτήστε και για απαλλαγή από φόρους στο Τμήμα Τελωνείων και για την κάρτα στάθμευσης αναπήρων.",
-     "dEn": "A grant to buy a car, raised by 50% in 2026, depending on the category. Now also for children under 18. Also ask Customs about tax exemption and about the disabled parking card.",
+     "dEl": "Χορηγία για αγορά αυτοκινήτου, αυξημένη κατά 50% από τις 10 Ιουλίου 2026: €5.250, €6.750 ή €13.500, ανάλογα με την κατηγορία. Επεκτάθηκε και σε παιδιά κάτω των 18. Ρωτήστε και για απαλλαγή από φόρους στο Τμήμα Τελωνείων και για την κάρτα στάθμευσης αναπήρων.",
+     "dEn": "A grant to buy a car, raised by 50% from 10 July 2026: €5,250, €6,750 or €13,500, depending on the category. Now also for children under 18. Also ask Customs about tax exemption and about the disabled parking card.",
      "url": "https://www.mlsi.gov.cy/mlsi/dsid/dsid.nsf"
     },
     {
@@ -203,8 +203,8 @@
      "e": "🦻",
      "el": "Χορηγία για ακουστικά βαρηκοΐας",
      "en": "Hearing-aid grant",
-     "dEl": "Το Υπουργείο Υγείας δίνει χορηγία για ακουστικά βαρηκοΐας σε παιδιά, σε ενήλικες με κώφωση από μικρή ηλικία και σε συνταξιούχους, κάθε λίγα χρόνια. Χρειάζεται συνταγή από γιατρό ΩΡΛ. Ρωτήστε τον γιατρό σας ΓεΣΥ για τα τωρινά ποσά.",
-     "dEn": "The Ministry of Health gives a grant for hearing aids to children, to adults deaf from an early age and to pensioners, every few years. You need a prescription from an ENT doctor. Ask your GESY doctor about current amounts.",
+     "dEl": "Το Υπουργείο Υγείας δίνει χορηγία για ακουστικά βαρηκοΐας σε παιδιά, σε ενήλικες με κώφωση από μικρή ηλικία και σε συνταξιούχους, κάθε λίγα χρόνια. Χρειάζεται συνταγή από γιατρό ΩΡΛ. Ρωτήστε τον γιατρό σας ΓεΣΥ για τα τωρινά ποσά. Ρωτήστε πριν αγοράσετε, γιατί μπορεί να χρειάζεται έγκριση από πριν.",
+     "dEn": "The Ministry of Health gives a grant for hearing aids to children, to adults deaf from an early age and to pensioners, every few years. You need a prescription from an ENT doctor. Ask your GESY doctor about current amounts. Ask before you buy, as prior approval may be needed.",
      "url": "https://www.moh.gov.cy"
     },
     {
@@ -282,9 +282,9 @@
      "e": "⛪",
      "el": "Στήριξη οικογενειών από την Εκκλησία της Κύπρου",
      "en": "Church of Cyprus family support",
-     "dEl": "Η Εκκλησία της Κύπρου δίνει οικονομική βοήθεια σε οικογένειες με τρία ή περισσότερα παιδιά, με αίτηση μέσω ίντερνετ.",
-     "dEn": "The Church of Cyprus gives financial help to families with three or more children, applied for online.",
-     "url": "https://www.churchofcyprus.org.cy"
+     "dEl": "Για το τρίτο παιδί της οικογένειας: €1.500 στη βάπτιση, €1.000 σε κάθε εγγραφή στο δημοτικό, στο γυμνάσιο και στο λύκειο, και κουπόνια για τρόφιμα τα Χριστούγεννα και το Πάσχα. Ισχύουν προϋποθέσεις, όπως μόνιμη διαμονή στην Κύπρο και θρησκευτικός γάμος των γονιών. Η αίτηση γίνεται μόνο μέσω ίντερνετ. Για βοήθεια τηλεφωνήστε στο 22 554678.",
+     "dEn": "For a family's third child: €1,500 at the baptism, €1,000 at each enrolment in primary school, gymnasium and lyceum, and food vouchers at Christmas and Easter. Conditions apply, such as permanent residence in Cyprus and the parents' church wedding. Applications are online only. For help call 22 554678.",
+     "url": "https://epidomateknou.iak.org.cy"
     },
     {
      "e": "🎓",
