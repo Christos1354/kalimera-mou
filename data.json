@@ -3,8 +3,8 @@
  "checked": "2027-01-02",
  "electricity": {
   "pricePerKwh": 0.3359,
-  "noteEl": "Οικιακό τιμολόγιο 01 ΑΗΚ: ενέργεια 17,89 σεντ, δίκτυο 3,93 σεντ, αναπροσαρμογή καυσίμων 9,6314 σεντ, ΥΔΥ 0,065 σεντ ανά kWh (από 1/1/2027), συν ΦΠΑ 5%, Ταμείο ΑΠΕ 0,5 σεντ και πάγια €8,94 το δίμηνο.",
-  "noteEn": "EAC household tariff 01: energy 17.89 c, network 3.93 c, fuel adjustment 9.6314 c, PSO 0.065 c per kWh (from 1 Jan 2027), plus 5% VAT, RES Fund 0.5 c and fixed charges of €8.94 per two months.",
+  "noteEl": "Οικιακό τιμολόγιο 01 ΑΗΚ: ενέργεια 17,89 σεντ, δίκτυο 3,93 σεντ, αναπροσαρμογή καυσίμων 9,6314 σεντ, ΥΔΥ 0,065 σεντ ανά kWh (από 1/1/2027), συν ΦΠΑ 5% (ισχύει μέχρι 31/3/2027), Ταμείο ΑΠΕ 0,5 σεντ και πάγια €8,94 το δίμηνο.",
+  "noteEn": "EAC household tariff 01: energy 17.89 c, network 3.93 c, fuel adjustment 9.6314 c, PSO 0.065 c per kWh (from 1 Jan 2027), plus 5% VAT (in force until 31 March 2027), RES Fund 0.5 c and fixed charges of €8.94 per two months.",
   "source": "https://www.eac.com.cy/supply/for-the-house/electricity-tariffs/fuel-price-adjustment/",
   "energy": 0.1789,
   "network": 0.0393,
@@ -155,8 +155,8 @@
      "e": "🤲",
      "el": "Επίδομα Προσωπικής Βοήθειας και Φροντίδας στο Σπίτι",
      "en": "Personal Assistance and Home Care Allowance",
-     "dEl": "Νέο ενιαίο επίδομα από 1η Αυγούστου 2026, με τον νέο νόμο 96(Ι)/2026. Ενώνει τα παλιά επιδόματα αναπηρίας, τις χορηγίες φροντίδας στο σπίτι και τη βοήθεια κινητικότητας. Δεν εξαρτάται πια από το εισόδημα ή την περιουσία της οικογένειας.",
-     "dEn": "A new unified allowance from 1 August 2026, under the new Law 96(I)/2026. It brings together the old disability benefits, home-care grants and mobility help. It no longer depends on family income or assets.",
+     "dEl": "Νέο ενιαίο επίδομα από 1η Αυγούστου 2026, με τον νέο νόμο 96(Ι)/2026. Ενώνει τα παλιά επιδόματα αναπηρίας, τις χορηγίες φροντίδας στο σπίτι και τη βοήθεια κινητικότητας. Δεν εξαρτάται πια από το εισόδημα ή την περιουσία της οικογένειας. Όσοι έπαιρναν ήδη κάποιο από τα παλιά επιδόματα δεν χρειάζεται να κάνουν νέα αίτηση. Οι νέες αιτήσεις γίνονται δεκτές σταδιακά, ανά κατηγορία. Για να μάθετε πότε μπορείτε να κάνετε αίτηση, τηλεφωνήστε στο 1450.",
+     "dEn": "A new unified allowance from 1 August 2026, under the new Law 96(I)/2026. It brings together the old disability benefits, home-care grants and mobility help. It no longer depends on family income or assets. People who already received one of the old benefits do not need to reapply. New applications are accepted in stages, by category. Call 1450 to find out when you can apply.",
      "url": "https://www.mlsi.gov.cy/mlsi/dsid/dsid.nsf"
     },
     {
@@ -236,6 +236,14 @@
      "en": "Childbirth grant",
      "dEl": "Εφάπαξ ποσό για κάθε παιδί που γεννιέται, από τις Κοινωνικές Ασφαλίσεις. Για άγαμες μητέρες υπάρχει και ειδικό βοήθημα τοκετού.",
      "dEn": "A lump sum for every child born, from Social Insurance. There is also a special childbirth grant for unmarried mothers.",
+     "url": "https://www.mlsi.gov.cy/mlsi/sid/sidv2.nsf"
+    },
+    {
+     "e": "👩‍🍼",
+     "el": "Στήριξη νέων μητέρων κάτω των 30 ετών",
+     "en": "Support for new mothers under 30",
+     "dEl": "€200 τον μήνα για 24 μήνες, για μητέρες που απέκτησαν το πρώτο τους παιδί από την 1η Σεπτεμβρίου 2025 και μετά και ήταν κάτω των 30 ετών στη γέννα. Δεν υπάρχουν εισοδηματικά κριτήρια. Δεν χρειάζεται ξεχωριστή αίτηση: πληρώνεται αφού εγκριθεί το βοήθημα τοκετού.",
+     "dEn": "€200 a month for 24 months, for mothers who had their first child on or after 1 September 2025 and were under 30 at the birth. There is no income test. No separate application is needed: it is paid once the childbirth grant is approved.",
      "url": "https://www.mlsi.gov.cy/mlsi/sid/sidv2.nsf"
     },
     {
@@ -491,5 +499,5 @@
    ]
   }
  ],
- "guideChecked": "2026-12-13"
+ "guideChecked": "2027-01-02"
 }
