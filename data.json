@@ -1,21 +1,21 @@
 {
- "version": "8-10-2026",
- "checked": "2026-10-08",
+ "version": "2-1-2027",
+ "checked": "2027-01-02",
  "electricity": {
-  "pricePerKwh": 0.3188,
-  "noteEl": "Οικιακό τιμολόγιο 01 ΑΗΚ: ενέργεια 17,89 σεντ, δίκτυο 3,93 σεντ, αναπροσαρμογή καυσίμων 8,0151 σεντ, ΥΔΥ 0,051 σεντ ανά kWh, συν ΦΠΑ 5%, Ταμείο ΑΠΕ 0,5 σεντ και πάγια €8,94 το δίμηνο.",
-  "noteEn": "EAC household tariff 01: energy 17.89 c, network 3.93 c, fuel adjustment 8.0151 c, PSO 0.051 c per kWh, plus 5% VAT, RES Fund 0.5 c and fixed charges of €8.94 per two months.",
-  "source": "https://www.eac.com.cy",
+  "pricePerKwh": 0.3359,
+  "noteEl": "Οικιακό τιμολόγιο 01 ΑΗΚ: ενέργεια 17,89 σεντ, δίκτυο 3,93 σεντ, αναπροσαρμογή καυσίμων 9,6314 σεντ, ΥΔΥ 0,065 σεντ ανά kWh (από 1/1/2027), συν ΦΠΑ 5%, Ταμείο ΑΠΕ 0,5 σεντ και πάγια €8,94 το δίμηνο.",
+  "noteEn": "EAC household tariff 01: energy 17.89 c, network 3.93 c, fuel adjustment 9.6314 c, PSO 0.065 c per kWh (from 1 Jan 2027), plus 5% VAT, RES Fund 0.5 c and fixed charges of €8.94 per two months.",
+  "source": "https://www.eac.com.cy/supply/for-the-house/electricity-tariffs/fuel-price-adjustment/",
   "energy": 0.1789,
   "network": 0.0393,
-  "fuel": 0.080151,
-  "pso": 0.00051,
+  "fuel": 0.096314,
+  "pso": 0.00065,
   "res": 0.005,
   "vat": 0.05,
   "meterFee": 0.94,
   "supplyFee": 8.0,
-  "fuelPeriodEl": "€0,080151/kWh (λογαριασμός 3/8–5/10/2026)",
-  "fuelPeriodEn": "€0.080151/kWh (bill 3 Aug–5 Oct 2026)"
+  "fuelPeriodEl": "€0,096314/kWh (διμηνιαίοι λογαριασμοί Δεκεμβρίου 2026, η τελευταία τιμή που δημοσίευσε η ΑΗΚ)",
+  "fuelPeriodEn": "€0.096314/kWh (two-monthly bills of December 2026, the latest figure published by EAC)"
  },
  "flight": {
   "amounts": {
@@ -30,8 +30,8 @@
   },
   "delayHours": 3,
   "cancelNoticeDays": 14,
-  "reformEl": "Τον Ιούνιο 2026 η ΕΕ συμφώνησε σε αναθεώρηση των κανόνων. Δεν ισχύει ακόμη: μετά την επίσημη έγκριση και δημοσίευση υπάρχει μεταβατική περίοδος 12 μηνών. Μέχρι τότε ισχύουν οι σημερινοί κανόνες (EC 261/2004).",
-  "reformEn": "In June 2026 the EU agreed a revision of the rules. It is not in force yet: after formal approval and publication there is a 12-month transition. Until then the current rules (EC 261/2004) apply.",
+  "reformEl": "Οι νέοι κανόνες της ΕΕ (Κανονισμός 2026/2202) δημοσιεύτηκαν στις 2 Οκτωβρίου 2026, αλλά θα εφαρμόζονται από τις 23 Οκτωβρίου 2027. Μέχρι τότε ισχύουν οι σημερινοί κανόνες (EC 261/2004).",
+  "reformEn": "The new EU rules (Regulation 2026/2202) were published on 2 October 2026 but apply from 23 October 2027. Until then the current rules (EC 261/2004) apply.",
   "source": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_el.htm"
  },
  "warranty": {
@@ -111,6 +111,14 @@
      "dEl": "Έκτακτο ποσό (€250 το 2026) που εγκρίνει κάθε χρόνο το Υπουργικό Συμβούλιο για τους δικαιούχους του επιδόματος χαμηλοσυνταξιούχων.",
      "dEn": "A one-off amount (€250 in 2026) approved each year by the Cabinet for recipients of the low-income pensioners' allowance.",
      "url": "https://www.dmsw.gov.cy"
+    },
+    {
+     "e": "💳",
+     "el": "CY ONE CARD: €200 για χαμηλοσυνταξιούχους",
+     "en": "CY ONE CARD: €200 for low-income pensioners",
+     "dEl": "Προπληρωμένη κάρτα με €200 για αγορές από πρατήρια καυσίμων, για όσους παίρνουν το επίδομα χαμηλοσυνταξιούχων. Οι αιτήσεις άρχισαν στις 7 Δεκεμβρίου 2026, μέσω της τράπεζάς σας. Αν πιστεύετε ότι δικαιούστε και δεν λάβατε επιστολή, τηλεφωνήστε στο 1450. Κρατήστε την κάρτα, γιατί θα χρησιμοποιηθεί και για επόμενα σχέδια.",
+     "dEn": "A prepaid card with €200 to spend at petrol stations, for people who receive the low-income pensioners' allowance. Applications opened on 7 December 2026, through your bank. If you think you qualify but got no letter, call 1450. Keep the card, as it will be used for future schemes too.",
+     "url": "https://www.gov.cy/dmsw-wbas/cy-one-card-2/"
     },
     {
      "e": "🏖️",
@@ -203,9 +211,9 @@
      "e": "📞",
      "el": "Φθηνότερα πακέτα τηλεφώνου για κωφούς και βαρήκοους",
      "en": "Cheaper phone packages for deaf and hard-of-hearing people",
-     "dEl": "Η CYTA προσφέρει ειδικά πακέτα για κινητό και ίντερνετ σε άτομα με προβλήματα ακοής ή ομιλίας.",
-     "dEn": "CYTA offers special mobile and internet packages for people with hearing or speech difficulties.",
-     "url": "https://www.cyta.com.cy/red-hearing-aid"
+     "dEl": "Η CYTA προσφέρει ειδικές χρεώσεις στο κινητό σε άτομα με προβλήματα ακοής, με μηνύματα και βιντεοκλήσεις δωρεάν ή με έκπτωση. Χρειάζεται βεβαίωση αναπηρίας.",
+     "dEn": "CYTA offers special mobile charges for people with hearing difficulties, with free or discounted messages and video calls. A disability certificate is needed.",
+     "url": "https://www.cyta.com.cy/redid/c1065"
     }
    ]
   },
@@ -218,8 +226,8 @@
      "e": "👨‍👩‍👧",
      "el": "Επίδομα τέκνου & μονογονεϊκής οικογένειας",
      "en": "Child benefit & single-parent benefit",
-     "dEl": "Για οικογένειες με εξαρτώμενα παιδιά, ανάλογα με το εισόδημα. Οι πολύτεκνοι και οι μονογονεϊκές οικογένειες έχουν επιπλέον στήριξη.",
-     "dEn": "For families with dependent children, depending on income. Large families and single parents receive extra support.",
+     "dEl": "Για οικογένειες με εξαρτώμενα παιδιά, ανάλογα με το εισόδημα. Από 1/1/2027 το όριο εισοδήματος ανέβηκε: €69.000 για ένα παιδί, €74.000 για δύο, €90.000 για τρία, €150.000 για τέσσερα και χωρίς όριο για πέντε ή περισσότερα. Αυξήθηκαν και τα ποσά για εισοδήματα μέχρι €44.000. Όσοι δεν έπαιρναν επίδομα το 2026 χρειάζεται να κάνουν αίτηση. Οι αιτήσεις αναμένονται τέλη Απριλίου ή αρχές Μαΐου 2027. Οι μονογονεϊκές οικογένειες έχουν επιπλέον στήριξη.",
+     "dEn": "For families with dependent children, depending on income. From 1 January 2027 the income limit rose: €69,000 for one child, €74,000 for two, €90,000 for three, €150,000 for four and no limit for five or more. Amounts also rose for incomes up to €44,000. Families who did not receive it in 2026 need to apply; applications are expected to open in late April or early May 2027. Single parents receive extra support.",
      "url": "https://www.dmsw.gov.cy"
     },
     {
